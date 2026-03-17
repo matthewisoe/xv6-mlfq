@@ -1,0 +1,18 @@
+# Build artifacts
+*.o
+*.d
+*.asm
+*.sym
+kernel/kernel
+user/_*
+fs.img
+xv6.out*
+mkfs/mkfs
+.gdbinit
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store

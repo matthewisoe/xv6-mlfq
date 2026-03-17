@@ -1,0 +1,185 @@
+Q3_test[MLFQ] t=2100 global boost to Q0
+
+[MLFQ] t=2100 PID 2 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 20 wake -> Q0 (slice=3)
+
+===============================================
+=        MLFQ Scheduler Test Program         =
+=        Testing SECH under MLFQ            =
+===============================================
+
+[TEST] Starting basic MLFQ test with mixed workloads
+[TEST] Waiting for 5 child processes to complete...
+[MLFQ] t=2100 PID 21 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 23 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 21 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 21 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 23 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2100 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2103 PID 21 slice used: Q0 -> Q1
+[MLFQ] t=2103 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2109 PID 21 slice used: Q1 -> Q2
+[MLFQ] t=2109 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2121 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2121 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2133 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2133 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2145 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2145 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2157 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2157 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2169 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2169 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2181 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2181 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2193 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2193 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2200 global boost to Q0
+[MLFQ] t=2202 PID 21 slice used: Q0 -> Q1
+[MLFQ] t=2202 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2208 PID 21 slice used: Q1 -> Q2
+[MLFQ] t=2208 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2220 PID 21 slice used: Q2 -> Q2
+[MLFQ] t=2220 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 21 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 23 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 21 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 23 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2230 PID 20 wake -> Q0 (slice=3)
+[MLFQ] t=2231 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2231 PID 23 wake -> Q0 (slice=3)
+[TEST] Child PID 21 exited with status 0
+[MLFQ] t=2231 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2231 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2231 PID 23 wake -> Q0 (slice=3)
+[MLFQ] t=2231 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2231 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2232 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2234 PID 23 slice used: Q0 -> Q1
+[MLFQ] t=2234 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2235 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2240 PID 23 slice used: Q1 -> Q2
+[MLFQ] t=2240 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2241 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2252 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2252 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2253 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2264 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2264 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2265 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2276 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2276 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2277 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2288 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2288 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2289 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2300 global boost to Q0
+[MLFQ] t=2302 PID 23 slice used: Q0 -> Q1
+[MLFQ] t=2302 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2303 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2308 PID 23 slice used: Q1 -> Q2
+[MLFQ] t=2308 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2309 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2320 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2320 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2332 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2332 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2344 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2344 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2356 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2356 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2368 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2368 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2380 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2380 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2380 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2383 PID 24 slice used: Q0 -> Q1
+[MLFQ] t=2383 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2389 PID 24 slice used: Q1 -> Q2
+[MLFQ] t=2389 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2400 global boost to Q0
+[MLFQ] t=2402 PID 23 slice used: Q0 -> Q1
+[MLFQ] t=2402 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2405 PID 24 slice used: Q0 -> Q1
+[MLFQ] t=2405 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2411 PID 23 slice used: Q1 -> Q2
+[MLFQ] t=2411 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2417 PID 24 slice used: Q1 -> Q2
+[MLFQ] t=2417 PID 22 wake -> Q0 (slice=3)
+[MLFQ] t=2429 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2429 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2429 PID 20 wake -> Q0 (slice=3)
+[MLFQ] t=2429 PID 25 wake -> Q0 (slice=3)
+[TEST] Child PID 22 exited with status 0
+[MLFQ] t=2441 PID 24 slice used: Q2 -> Q2
+[MLFQ] t=2441 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2453 PID 23 slice used: Q2 -> Q2
+[MLFQ] t=2453 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2465 PID 24 slice used: Q2 -> Q2
+[MLFQ] t=2465 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2476 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2488 PID 24 slice used: Q2 -> Q2
+[MLFQ] t=2488 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2500 global boost to Q0
+[MLFQ] t=2502 PID 24 slice used: Q0 -> Q1
+[MLFQ] t=2502 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2508 PID 24 slice used: Q1 -> Q2
+[MLFQ] t=2508 PID 23 wake -> Q0 (slice=3)
+[MLFQ] t=2508 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2508 PID 20 wake -> Q0 (slice=3)
+[MLFQ] t=2508 PID 25 wake -> Q0 (slice=3)
+[TEST] Child PID 23 exited with status 0
+[MLFQ] t=2520 PID 24 slice used: Q2 -> Q2
+[MLFQ] t=2520 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2532 PID 24 slice used: Q2 -> Q2
+[MLFQ] t=2532 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2539 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2539 PID 24 wake -> Q0 (slice=3)
+[MLFQ] t=2539 PID 20 wake -> Q0 (slice=3)
+[TEST] Child PID 24 exited with status 0
+[MLFQ] t=2540 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2541 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2542 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2543 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2544 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2545 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2546 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2547 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2548 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2549 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2550 PID 25 wake -> Q0 (slice=3)
+[MLFQ] t=2550 PID 20 wake -> Q0 (slice=3)
+[TEST] Child PID 25 exited with status 0
+
+=== Consolidated child logs (no interleaving) ===
+--- cpu-p21.log ---
+[START] PID 21 (CPU Worker 1) started - will do 2000 work units
+[Finish] PID 21 (CPU Worker 1) completed all 2000 work units
+--- io-p22.log ---
+[TEST] PID 22 (IO Worker 1) started - will do 10 IO operations
+[TEST] PID 22 (IO Worker 1) completed all 10 IO operations
+--- cpu-p23.log ---
+[START] PID 23 (CPU Worker 1) started - will do 2500 work units
+[Finish] PID 23 (CPU Worker 1) completed all 2500 work units
+--- cpu-p24.log ---
+[START] PID 24 (CPU Worker 2) started - will do 1800 work units
+[Finish] PID 24 (CPU Worker 2) completed all 1800 work units
+--- io-p25.log ---
+[[MLFQ] t=2551 PID 20 wake -> Q0 (slice=3)
+TEST] PID 25 (IO Worker 2) started - will do 11 IO operations
+[TEST] PID 25 (IO Worker 2) completed all 11 IO operations
+
+===============================================
+=           Test Completed Successfully      =
+===============================================

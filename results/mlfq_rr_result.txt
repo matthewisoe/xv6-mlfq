@@ -1,0 +1,48 @@
+mlfq_rr
+[MLFQ] t=585 PID 2 wake -> Q0 (slice=3)
+[MLFQ] t=585 PID 6 wake -> Q0 (slice=3)
+=== MLFQ RR Test (Same Queue Fairness) ===
+[W0] pid=7 round=0 start
+[W0] pid=7 round=0 end
+[W0] pid=7 round=1 start
+[W0] pid=7 round=1 end
+[W0] pid=7 round=2 start
+[W0] pid=7 round=2 end
+[W0] pid=7 round=3 start
+[W0] pid=7 round=3 end
+[W0] pid=7 round=4 start
+[W0] pid=7 round=4 end
+[W0] pid=7 round=5 start
+[W0] pid=7 round=5 end
+[W0] pid=7 done
+[MLFQ] t=586 PID 6 wake -> Q0 (slice=3)
+[W1] pid=8 round=0 start
+[W1] pid=8 round=0 end
+[W1] pid=8 round=1 start
+[W1] pid=8 round=1 end
+[W1] pid=8 round=2 start
+[W1] pid=8 round=2 end
+[W1] pid=8 round=3 start
+[W1] pid=8 round=3 end
+[W1] pid=8 round=4 start
+[W1] pid=8 round=4 end
+[W1] pid=8 round=5 start
+[W1] pid=8 round=5 end
+[W1] pid=8 done
+[W2] pid=9 round=0 start
+[W2] pid=9 round=0 end
+[W2] pid=9 round=1 start
+[W2] pid=9 round=1 end
+[W2] pid=9 round=2 start
+[W2] pid=9 round=2 end
+[W2] pid=9 round=3 start
+[W2] pid=9 round=3 end
+[W2] pid=9 round=4 start
+[W2] pid=9 round=4 end
+[W2] pid=9 round=5 start
+[W2] pid=9 round=5 end
+[W2] pid=9 done
+[PARENT] child 7 exit=0
+[PARENT] child 8 exit=0
+[PARENT] child 9 exit=0
+=== RR Test Complete: 3 workers ===
